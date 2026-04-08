@@ -2,8 +2,5 @@
   "name": "design-process",
   "version": "0.1.0",
   "description": "Product design process guide: 7 stages from task definition to results verification with tracking, checklists, and artifact generation",
-  "author": {
-    "name": "Dmitry Rybalka"
-  },
   "keywords": ["design", "product-design", "ux", "process", "workflow"]
 }
